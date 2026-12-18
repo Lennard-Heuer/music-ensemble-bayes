@@ -1,0 +1,6 @@
+# Keep local data, model output and notebook checkpoints out of commits.
+*
+!/.gitignore
+!/README.md
+!/Music_Ensemble.ipynb
+!/environment.yml
